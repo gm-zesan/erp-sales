@@ -4,6 +4,13 @@ This is a powerful ERP Sales Management Module built using Laravel. It supports 
 
 ---
 
+## Live Demo Link
+
+- 🌐 URL: http://erp-sales.deshicreative.com/
+
+
+---
+
 
 ## 🔐 Admin Panel Access (Demo)
 
@@ -37,8 +44,8 @@ This is a powerful ERP Sales Management Module built using Laravel. It supports 
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/gm-zesan/erp-sales.git
-cd erp-sales
+git clone https://github.com/gm-zesan/erp-system.git
+cd erp-system
 ```
 
 ### 2️⃣ Install Dependencies
