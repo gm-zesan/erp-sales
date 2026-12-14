@@ -1,4 +1,4 @@
-# 🛒 Simple ERP system — Laravel 12
+# 🛒 Simple ERP system - Laravel 12
 
 This is a powerful ERP Sales Management Module built using Laravel. It supports full sales tracking, product & customer integration, notes management, trash/restore functionality, dynamic entry with Ajax, and more.
 
@@ -12,10 +12,7 @@ This is a powerful ERP Sales Management Module built using Laravel. It supports 
 ---
 
 
-## 🔐 Admin Panel Access (Demo)
-
-- 📧 Email: gmzesan7767@gmail.com
-- 🔑 Password: 12345678aA
+Admin login details are not published here. Run `php artisan db:seed` to create the seeded user, or create an account from the register page.
 
 
 ---
@@ -109,13 +106,7 @@ http://127.0.0.1:8000
 
 ---
 
-## 🔐 Default Credentials (if seed data)
-
-| Email                 | Password   |
-| --------------------- | ---------- |
-| gmzesan7767@gmail.com | 12345678aA |
-
-*(Change in Seeder if provided)*
+The database seeder creates a default user for local testing. Set your own email and password in `database/seeders/DatabaseSeeder.php` before seeding, or create an account from the register page.
 
 ---
 
